@@ -1,2 +1,14 @@
+# Dependências do Node
 node_modules/
+
+# Arquivos de ambiente (senhas e segredos)
 .env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
